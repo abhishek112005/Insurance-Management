@@ -1,0 +1,14 @@
+ABC Insurance Management System
+Release Version: 2.0
+
+New Features:
+1. Vehicle insurance claims management.
+2. Premium calculation enhancements.
+3. Claim verification process.
+4. Customer contact number management.
+5. Insurance coverage conflict resolution.
+
+Improvements:
+1. Updated policy management.
+2. Improved claim approval workflow.
+3. Updated customer information.
